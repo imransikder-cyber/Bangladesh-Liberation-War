@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bangladesh Liberation War 1971 | Victory Day</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --green:#006a4e;
+  --red:#f42a41;
+  --dark:#0b0b0b;
+  --light:#f5f5f5;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  background:var(--dark);
+  color:var(--light);
+  line-height:1.7;
+}
+section{
+  padding:70px 8%;
+}
+h1,h2,h3{
+  text-align:center;
+}
+h2{
+  font-size:2.3rem;
+  margin-bottom:30px;
+}
+p{
+  max-width:900px;
+  margin:10px auto;
+  text-align:center;
+  opacity:.9;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+.card{
+  background:#111;
+  padding:20px;
+  border-radius:14px;
+  border:1px solid #222;
+  transition:.4s;
+  text-align:center;
+}
+.card:hover{
+  transform:translateY(-6px);
+  border-color:var(--red);
+  box-shadow:0 0 25px rgba(244,42,65,.3);
+}
+img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:
+    linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.95)),
+    url("https://upload.wikimedia.org/wikipedia/commons/f/f9/Flag_of_Bangladesh.svg")
+    center/cover;
+}
+.hero h1{
+  font-size:3.2rem;
+}
+.hero span{
+  color:var(--red);
+}
+
+/* MAP */
+.map .card{
+  cursor:pointer;
+}
+
+/* FIREWORKS */
+#fireworks{
+  position:fixed;
+  top:0;
+  left:0;
+  pointer-events:none;
+  z-index:999;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  padding:30px;
+  text-align:center;
+  border-top:1px solid #222;
+}
+footer span{
+  color:var(--red);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<h1>Bangladesh <span>Liberation War</span> 1971</h1>
+<p>
+“এবারের সংগ্রাম আমাদের মুক্তির সংগ্রাম, এবারের সংগ্রাম স্বাধীনতার সংগ্রাম”
+<br><strong>56th Victory Day – 16 December</strong>
+</p>
+</section>
+
+<!-- FATHER OF NATION -->
+<section>
+<h2>Father of the Nation | জাতির পিতা</h2>
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Sheikh_Mujibur_Rahman_1971.jpg">
+<h3>Bangabandhu Sheikh Mujibur Rahman</h3>
+<p>
+জাতির পিতা বঙ্গবন্ধু শেখ মুজিবুর রহমান বাংলাদেশের স্বাধীনতার মহান স্থপতি।
+</p>
+</div>
+</section>
+
+<!-- NATIONAL LEADERS -->
+<section>
+<h2>National Leaders | জাতীয় চার নেতা</h2>
+<div class="grid">
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Syed_Nazrul_Islam.jpg"><h3>Syed Nazrul Islam</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Tajuddin_Ahmad.jpg"><h3>Tajuddin Ahmad</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Mansur_Ali.jpg"><h3>M. Mansur Ali</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/AHM_Quamruzzaman.jpg"><h3>A.H.M. Quamruzzaman</h3></div>
+</div>
+</section>
+
+<!-- BIR SRESHTHO -->
+<section>
+<h2>Bir Sreshtho | বীরশ্রেষ্ঠ (৭ জন)</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Mohammad_Ruhul_Amin.jpg">
+<h3>Mohammad Ruhul Amin</h3>
+<p>Navy</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Munshi_Abdur_Rouf.jpg">
+<h3>Munshi Abdur Rouf</h3>
+<p>Army</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Mostafa_Kamal.jpg">
+<h3>Mostafa Kamal</h3>
+<p>Army</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matiur_Rahman.jpg">
+<h3>Matiur Rahman</h3>
+<p>Air Force</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Noor_Mohammad_Sheikh.jpg">
+<h3>Noor Mohammad Sheikh</h3>
+<p>Army</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Hamidur_Rahman.jpg">
+<h3>Hamidur Rahman</h3>
+<p>Army</p>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Abdur_Rouf_EPR.jpg">
+<h3>Abdur Rouf</h3>
+<p>EPR (BGB)</p>
+</div>
+
+</div>
+</section>
+
+<!-- SECTOR COMMANDERS -->
+<section>
+<h2>All Sector Commanders</h2>
+<div class="grid">
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Ziaur_Rahman_1971.jpg"><h3>Sector 1 – Ziaur Rahman</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Khaled_Mosharraf.jpg"><h3>Sector 2 – Khaled Mosharraf</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/01/KM_Shafiullah.jpg"><h3>Sector 3 – K.M. Shafiullah</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Chitta_Ranjan_Dutta.jpg"><h3>Sector 4 – C.R. Dutta</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Mir_Shawkat_Ali.jpg"><h3>Sector 5 – Mir Shawkat Ali</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Khademul_Bashar.jpg"><h3>Sector 6 – Khademul Bashar</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Nazmul_Huq.jpg"><h3>Sector 7 – Nazmul Huq</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Abu_Osman_Chowdhury.jpg"><h3>Sector 8 – Abu Osman</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/45/M_A_Jalil.jpg"><h3>Sector 9 – M.A. Jalil</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Naval_Commando_1971.jpg"><h3>Sector 10 – Naval Commandos</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Abu_Taher.jpg"><h3>Sector 11 – Abu Taher</h3></div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section>
+<h2>Liberation War Gallery</h2>
+<div class="grid">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Bangladesh_Liberation_War_1971.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Mukti_Bahini_1971.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Surrender_1971_Dhaka.jpg">
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>
+Project by <span>Farian Imran</span><br>
+Northern University Bangladesh<br>
+Liberation War 1971 – Academic Project
+</p>
+</footer>
+
+</body>
+</html>
